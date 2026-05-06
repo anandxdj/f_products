@@ -1,9 +1,9 @@
 # Agent Log
 
-## [2026-05-06] - Theme Update: Cyber Pink
-- **Action:** Switched the dual-tone theme from Green to Pink.
+## [2026-05-06] - Documentation Refactor: README.md
+- **Action:** Completely rewrote the `README.md`.
 - **Details:** 
-    - Updated all accent colors and glow effects to "Cyber Pink" (`#ff007f`).
-    - Maintained the premium minimalist "VELOCITY" brand identity.
-    - Updated project documentation to reflect the new color scheme.
-- **Reason:** User requested a color change to pink.
+    - Replaced the boilerplate Vite readme with a custom VELOCITY brand readme.
+    - Added sections for Vision, Tech Stack, LLM Wiki Structure, and Features.
+    - Provided updated installation and usage instructions.
+- **Reason:** Project has evolved significantly from the initial setup.
